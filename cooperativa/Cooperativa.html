@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cooperativa Escolar</title>
+
+    <style>
+        /* ======== ESTILOS GENERALES ======== */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6f9;
+            
+        }
+
+        header{
+        background: linear-gradient(50deg ,#0f3b63 ,black);
+        color: white;
+        text-align: center;
+        padding: 40px;
+        font-size: 2 em;
+        font-weight: bold;
+        letter-spacing: 1px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);  
+        }
+        
+        /* ======== BARRA LATERAL ======== */
+        /* Esto es para la columna del lado izquierdo */
+        .sidebar {
+            width: 230px;
+            background-color: #0f3b63; /* Azul escolar */
+            color: white;
+            height: 100vh;
+            padding: 20px;
+            position: fixed;
+        }
+
+        .sidebar h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .menu-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .menu-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* ======== CONTENIDO PRINCIPAL ======== */
+        /* Esto sirve para correr el contenido hacia la derecha */
+        .main {
+            margin-left: 250px;
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* ======== TARJETAS DE PRODUCTOS ======== */
+        .producto {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .producto img {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        .info {
+            display: flex;
+            align-items: center;
+        }
+
+        .precio {
+            font-weight: bold;
+            color: #0f3b63;
+        }
+
+        /* Aviso de pocas unidades */
+        .low-stock {
+            color: red;
+            font-size: 12px;
+            margin-top: 2px;
+        }
+
+        /* ======== BOTÓN ======== */
+        .btn {
+            margin-top: 20px;
+            background: #0f3b63;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background: #0a2a46;
+        }
+
+    </style>
+</head>
+<body>
+    <header>Cooperativa</header>
+
+    <!-- ======== BARRA LATERAL ======== -->
+    <div class="sidebar">
+        <h2>Menú Alumnos</h2>
+
+        <!-- Opciones del menú -->
+        <div class="menu-item">Inventario</div>
+        <div class="menu-item">Reportes</div>
+        <div class="menu-item">Pedidos</div>
+         <!--Categorias-->
+         
+        <h2>Categorias</h2>
+        <div class="menu-item">Alimentos</div>
+        <div class="menu-item">Bebidas</div>
+        <div class="menu-item">Snacks</div>
+        <div class="menu-item">Productos adicionales</div>
+    </div>
+
+    <!-- ======== CONTENIDO PRINCIPAL ======== -->
+    <div class="main">
+       
+
+        <!-- Producto 1 -->
+        <div class="producto">
+            <div class="info">
+                <img src="https://cdn-icons-png.flaticon.com/512/1047/1047711.png" alt="">
+                <div>
+                    Alimentos
+                    <div class="low-stock"></div>
+                </div>
+            </div>
+            <div class="precio"></div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="producto">
+            <div class="info">
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046786.png" alt="">
+                Snacks
+            </div>
+            <div class="precio"></div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="producto">
+            <div class="info">
+                <img src="https://cdn-icons-png.flaticon.com/512/2909/2909836.png" alt="">
+                Sándwich de Jamón
+            </div>
+            <div class="precio"></div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="producto">
+            <div class="info">
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046743.png" alt="">
+                
+            </div>
+            <div class="precio"></div>
+        </div>
+
+      
+</body>
+</html
